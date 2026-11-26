@@ -1,4 +1,7 @@
-#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Christoph Medicus
+# SPDX-License-Identifier: MIT
+
+
 """
 Export all bookmarks from a single Firefox folder (including subfolders)
 as Markdown, HTML, TXT or ZIP – ideal for pasting into an AI chat.

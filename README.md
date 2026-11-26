@@ -122,4 +122,5 @@ python3 firefox_folder_export.py -h
 
 Forks, stars, ideas via Pull request are welcome!
 
+Licence: MIT
 Contact: dev@betakontext.de

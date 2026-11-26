@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Christoph Medicus
+// SPDX-License-Identifier: MIT
+
 // background.js – Bookmark Folder Export
 //
 // Right-click a bookmark folder → export as .md / .html / .txt / .zip
